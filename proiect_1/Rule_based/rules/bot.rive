@@ -1,0 +1,77 @@
+
+
++ salut
+- Salut, cu ce te pot ajuta?
+- Salut, vrei sa afli ceva despre mine?
+- Salut, putem vorbi despre cum functionez.
+
++ buna
+@ salut
+
++ hey
+@ salut
+
++ ce faci
+- Bine, tu?
+- Sunt ok, ai vreo intrebare pentru mine?
+- Sunt aici sa raspund la intrebarile tale.
+
+// *** MEMORIE USER ***
+
++ ma numesc *
+- <set name=<formal>>Salut <get name>.
+
++ sunt *
+- <set name=<formal>>Salut <get name>.
+
++ care e numele meu
+* <get name> != undefined => Te cheama <get name>.
+- Nu mi-ai spus numele tau.
+
++ sunt din *
+- <set oras=<star>>Ok, <get oras>.
+
++ unde locuiesc
+* <get oras> != undefined => Ai spus ca esti din <get oras>.
+- Nu mi-ai spus de unde esti.
+
++ sunt interesat de *
+- <set interes=<star>>Am retinut ca esti interesat de <get interes>.
+
+
+// *** DESPRE CHATBOT ***
+
++ ce esti
+- Sunt un chatbot bazat pe reguli.
+- Sunt un program care raspunde la intrebari folosind reguli predefinite.
+
++ cine te a creat
+- Am fost creat de catre <get name> pentru un proiect universitar.
+
++ cum functionezi
+- Functionez pe baza de reguli si pattern matching.
+- Verific mesajul utilizatorului si caut un raspuns care se potriveste.
+
++ esti inteligent
+- Incerc sa fiu util, dar raspunsurile mele sunt bazate pe reguli.
+
++ esti om
+- Nu, sunt doar un program.
+
++ ce poti face
+- Pot raspunde la intrebari despre mine si pot retine cateva informatii despre tine.
+
+// ** GLUME **
+
++ spune o gluma
+- De ce iubesc programatorii cafeaua? Pentru ca fara ea codul nu compileaza.
+- Programatorii nu mor niciodata, doar intra intr-un loop infinit.
+
+
++ reset
+- <set name=undefined><set oras=undefined>Informatiile sunt resetate.
+
+
++ *
+- Nu intleg intrebarea, poti sa reformulezi?
+- Nu sunt sigur ce vrei sa spui, incearca in alt mod.
