@@ -1,0 +1,41 @@
+Problema 0-1 Knapsack
+Capacitate: 165
+
+Hill Climbing
+Solutie: [1, 1, 1, 0, 0, 0, 1, 0, 0, 0]
+Valoare: 265
+Greutate: 146
+Fitness: 265
+Timp: 0.0163 secunde
+
+Simulated Annealing
+Solutie: [1, 1, 1, 1, 0, 1, 0, 0, 0, 0]
+Valoare: 309
+Greutate: 165
+Fitness: 309
+Timp: 0.0188 secunde
+
+Algoritm Genetic
+Solutie: [1, 1, 0, 1, 0, 0, 1, 0, 0, 0]
+Valoare: 284
+Greutate: 161
+Fitness: 284
+Timp: 0.0334 secunde
+
+Problema continua De Jong 1
+
+Hill Climbing
+Solutie: [0.0001, -0.0003, -0.0001, 0.0003, 0.0001]
+f(x): 0.0
+Timp: 0.0058 secunde
+
+Simulated Annealing
+Solutie: [0.0112, 0.0096, -0.0107, 0.0047, -0.0027]
+f(x): 0.000359
+Timp: 0.0085 secunde
+
+Algoritm Genetic
+Solutie: [0.0, 0.0011, 0.0, 0.0002, 0.0]
+f(x): 1e-06
+Timp: 0.0243 secunde
+
