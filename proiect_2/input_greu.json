@@ -1,0 +1,9 @@
+{
+    "rows": 20,
+    "cols": 20,
+    "wall_probability": 0.25,
+    "seed": 42,
+    "max_noduri_expandate": 100000,
+    "max_timp_sec": 30.0,
+    "max_adancime": 10000
+}
